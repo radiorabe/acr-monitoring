@@ -10,11 +10,11 @@ on:
 
 jobs:
   release-container:
-    uses: radiorabe/actions/.github/workflows/release-container.yaml@9d40a934aae300f2fa9a962b8d19e0f093c83a3a # v0.45.2
+    uses: radiorabe/actions/.github/workflows/release-container.yaml@78c10a0336c51a70e9caa11a9ff877ea8b65d72d # v0.45.3
     with:
       image: ghcr.io/radiorabe/acrmonitoring
       name: acrmonitoring
       display-name: Analyse ACRCloud data dumps and generate events for Zabbix
       tags: minimal rhel9 ubi9 rabe minio kafka cloudevents acrcloud
   mkdocs:
-    uses: radiorabe/actions/.github/workflows/release-mkdocs.yaml@9d40a934aae300f2fa9a962b8d19e0f093c83a3a # v0.45.2
+    uses: radiorabe/actions/.github/workflows/release-mkdocs.yaml@78c10a0336c51a70e9caa11a9ff877ea8b65d72d # v0.45.3
